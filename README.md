@@ -68,7 +68,7 @@
     <tr>
       <td align="center">
         <br/>
-        <h3><a href="https://github.com/Keshav-Chaudhary/TrustLayer-AI">TrustLayer-AI</a></h3>
+        <p><strong><a href="https://github.com/Keshav-Chaudhary/TrustLayer-AI">TrustLayer-AI</a></strong></p>
         <p>
           Grounded, Explainable &amp; Anti-Hallucinatory AI Hotel Recommendation Engine with <b>5D Aspect-Based Sentiment Analysis</b>.
         </p>
